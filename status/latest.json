@@ -7,8 +7,8 @@
  "storm_day": "12:00 UTC to 12:00 UTC (06:00 CST to 06:00 CST)",
  "source": "NOAA MRMS MESH_Max_1440min_00.50, NOAA Open Data on AWS (s3://noaa-mrms-pds)",
  "archive_start": "2020-10-14",
- "last_storm_day": "2026-11-29",
- "built_utc": "2026-12-01T04:49Z",
+ "last_storm_day": "2026-12-01",
+ "built_utc": "2026-12-02T12:34Z",
  "years": {
   "2020": {
    "first": "2020-10-14",
@@ -60,13 +60,11 @@
   },
   "2026": {
    "first": "2026-01-01",
-   "last_processed": "2026-11-29",
-   "days": 333,
-   "missing": [
-    "2026-11-30"
-   ],
-   "tiles": 6010,
-   "bytes": 17357073
+   "last_processed": "2026-12-01",
+   "days": 335,
+   "missing": [],
+   "tiles": 6013,
+   "bytes": 17358659
   }
  }
 }
