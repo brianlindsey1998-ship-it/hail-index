@@ -1,0 +1,12 @@
+{
+ "year": 2026,
+ "first": "2026-01-01",
+ "last_processed": "2026-12-17",
+ "days": 351,
+ "missing": [],
+ "errors": [],
+ "tiles": 6017,
+ "cells": 7928457,
+ "bytes": 17460698,
+ "thresh_mm": 12.7
+}
